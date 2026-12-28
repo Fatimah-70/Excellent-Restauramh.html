@@ -1,0 +1,324 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f3e5ff;
+    color: #3b1758;
+}
+header {
+    background-color: #5b168a;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 35px;
+}
+
+header p {
+    font-size: 18px;
+}
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #d8b4f8;
+}
+section {
+    padding: 30px;
+    margin: 20px;
+    text-align: center;
+}
+
+h2 {
+    color: #6a1b9a;
+    font-size: 28px;
+}
+.menu-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.food {
+    background-color: white;
+    width: 250px;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(100, 50, 150, 0.2);
+}
+
+.food img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.food h3 {
+    color: #6a1b9a;
+}
+
+.price {
+    color: #9b59b6;
+    font-weight: bold;
+}
+#offer {
+    background-color: #dfc3f5;
+    border-radius: 15px;
+}
+footer {
+    background-color: #7b2da0;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+
+}
+@media (max-width: 600px) {
+
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    .menu-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+}
+.logo {
+    width: 350px;
+    height: auto;
+    display: block;
+    margin: 0 auto 15px;
+}
+.login-page {
+    background-color: #f3e5ff;
+    min-height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    background-color: white;
+    width: 350px;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(100, 50, 150, 0.2);
+}
+
+.login-logo {
+    width: 200px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.login-box h1 {
+    color: #7b2da0;
+}
+
+.login-box p {
+    color: #704080;
+}
+
+.login-box label {
+    display: block;
+    text-align: left;
+    margin-top: 15px;
+    color: #7b2da0;
+    font-weight: bold;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #b57edc;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 25px;
+    background-color: #7b2da0;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.login-box button:hover {
+    background-color: #5b168a;
+}
+
+.login-footer {
+    margin-top: 20px;
+    font-size: 13px;
+}
+.forgot-password {
+    display: block;
+    text-align: right;
+    color: #7b2da0;
+    text-decoration: none;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.forgot-password:hover {
+    color: #c99bea;
+    text-decoration: underline;
+}
+.home-link {
+    display: block;
+    color: #7b2da0;
+    text-decoration: none;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.home-link:hover {
+    text-decoration: underline;
+}
+#tables {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+#tables h2 {
+    color: #7b2da0;
+    margin-bottom: 25px;
+}
+
+.table-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.table-card {
+    background-color: #f3e5ff;
+    border: 2px solid #b57edc;
+    border-radius: 15px;
+    padding: 25px;
+    width: 200px;
+    box-shadow: 0 4px 10px rgba(100, 50, 150, 0.2);
+}
+
+.table-card h3 {
+    color: #7b2da0;
+}
+
+.table-card p {
+    color: #704080;
+    font-weight: bold;
+}
+
+.food{
+background-color: #cda3e8;
+color: #fff;
+    padding:20px;
+}
+
+header a { 
+    color: #d8b4f8;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+header a :hover{
+text-decoration: underline;
+}
+main{ 
+    padding: 40px 20px;
+}
+h1{
+    color: #6a1b9a;
+    margin-bottom: 5px;
+}
+h2{ 
+color: #7b2da0;
+margin-top: 20px;
+}
+form{
+background-color: #7b2da0;
+border-radius: 2px solid darkmagenta;
+width: 320px;
+margin: 20px auto;
+padding: 25px;
+text-align: left;
+box-shadow: 0 6px 15px white;
+}
+label{
+font-weight: bold;
+color: #e1c4ff;
+}
+input[ type="text"],
+input[ type="password"] {
+width: 100%;
+padding:10px;
+margin-top:6px;
+margin-bottom: 15px;   
+border: 1px solid #d8b4f8;
+border-radius: boder-box;
+background-color: #e1c4ff;
+}
+button{ 
+width: 100%;
+padding: 12px;
+background-color: #e1c4ff;
+color: #4b0878;
+border: none;
+border-radius: 6px;
+font-weight: bold;
+font-size: 16px;
+cursor:pointer ;
+}
+
+button:hover{
+background-color: #a65bd4;
+color: #ffffff;
+    
+}
+.links a {
+    color: #7b2da0;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 10px;
+}
+.links a:hover{
+color: #a65bd4;
+text-decoration: underline;
+}
+form h3 {
+    color: white;
+    text-align: center;
+}
+
+form {
+    margin: 30px auto;
+}
+
+.links {
+    text-align: center;
+    margin-top: 25px;
+}
